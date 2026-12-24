@@ -1,0 +1,2164 @@
+/* ====================================================================== */
+/* One-screen density pass for M2 / M3 / M4 on desktop                     */
+/* Only spacing, paddings, module gaps and chart container heights change. */
+/* Font sizes, data, interactive controls and visuals are preserved.       */
+/* ====================================================================== */
+
+@media (min-width: 1001px) {
+  html body .app-main:has(.page--m2),
+  html body .app-main:has(.page--m3),
+  html body .app-main:has(.page--m4) {
+    padding: 12px 16px 12px !important;
+  }
+
+  html body .page--m2 .page-header,
+  html body .page--m3 .page-header,
+  html body .page--m4 .page-header {
+    margin-bottom: 8px !important;
+    padding-bottom: 7px !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m2 .page-header h1,
+  html body .page--m3 .page-header h1,
+  html body .page--m4 .page-header h1 {
+    line-height: 1.15;
+  }
+
+  html body .page--m2 .page-summary,
+  html body .page--m3 .page-summary,
+  html body .page--m4 .page-summary {
+    line-height: 1.45 !important;
+  }
+}
+
+/* ---------------------------------------------------------------------- */
+/* M2                                                                      */
+/* ---------------------------------------------------------------------- */
+html body .page--m2 .m2-layout {
+  gap: 14px !important;
+}
+
+html body .page--m2 .panel {
+  padding: 12px 16px !important;
+}
+
+html body .page--m2 .panel > .panel-head {
+  padding-bottom: 6px !important;
+}
+
+html body .page--m2 .m2-chart-head {
+  padding-bottom: 5px !important;
+}
+
+html body .page--m2 .m2-title-explain {
+  margin-top: 2px !important;
+  line-height: 1.4 !important;
+}
+
+html body .page--m2 .m2-legend-board {
+  margin: 5px 0 2px !important;
+  padding: 5px 10px !important;
+  gap: 4px 14px !important;
+  line-height: 1.35 !important;
+}
+
+html body .page--m2 .dumbbell-wrap {
+  padding: 0 !important;
+}
+
+html body .page--m2 .m2-formula {
+  margin: 4px 0 3px !important;
+  padding: 7px 10px !important;
+  line-height: 1.48 !important;
+}
+
+html body .page--m2 .m2-formula-head {
+  margin-bottom: 2px !important;
+}
+
+html body .page--m2 .m2-formula-note {
+  margin-top: 2px !important;
+  padding-top: 3px !important;
+}
+
+html body .page--m2 .m2-aside {
+  padding-left: 14px !important;
+}
+
+html body .page--m2 .ledger-head {
+  padding: 4px 2px !important;
+}
+
+html body .page--m2 .ledger-row {
+  height: 34px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+html body .page--m2 .province-detail {
+  padding: 8px 10px !important;
+  margin-top: 6px !important;
+}
+
+html body .page--m2 .province-detail-head h3 {
+  margin: 1px 0 !important;
+}
+
+html body .page--m2 .province-museum-row {
+  padding: 3px 0 !important;
+}
+
+html body .page--m2 .province-detail-foot {
+  margin-top: 4px !important;
+}
+
+/* ---------------------------------------------------------------------- */
+/* M3                                                                      */
+/* ---------------------------------------------------------------------- */
+html body .page--m3 .m3-layout {
+  gap: 14px !important;
+}
+
+html body .page--m3 .panel,
+html body .page--m3 .treemap-panel,
+html body .page--m3 .composition-panel,
+html body .page--m3 .ranking-panel,
+html body .page--m3 .reading-panel,
+html body .page--m3 .m3-bottom-row .m3-province-panel {
+  padding: 13px 16px !important;
+}
+
+html body .page--m3 .panel > .panel-head {
+  padding-bottom: 6px !important;
+}
+
+html body .page--m3 .treemap-head {
+  padding-bottom: 5px !important;
+}
+
+html body .page--m3 .treemap-tools {
+  gap: 4px 8px !important;
+}
+
+html body .page--m3 .treemap-search input {
+  height: 34px !important;
+}
+
+html body .page--m3 .year-control {
+  height: 34px !important;
+}
+
+html body .page--m3 .year-control select {
+  height: 30px !important;
+}
+
+html body .page--m3 .treemap-wrap {
+  padding: 3px 0 1px !important;
+}
+
+html body .page--m3 .treemap-panel .chart-caption {
+  padding-top: 6px !important;
+}
+
+html body .page--m3 .chart-caption .caption-lines p {
+  line-height: 1.4 !important;
+}
+
+html body .page--m3 .m3-aside {
+  gap: 10px !important;
+}
+
+html body .page--m3 .composition-panel .donut-block {
+  gap: 10px !important;
+}
+
+html body .page--m3 .composition-panel .donut-svg {
+  width: 150px !important;
+  height: 150px !important;
+  flex: 0 0 150px !important;
+}
+
+html body .page--m3 .donut-legend > div {
+  padding: 3px 0 !important;
+}
+
+html body .page--m3 .composition-panel .composition-caption {
+  margin-top: 5px !important;
+  padding-top: 5px !important;
+  line-height: 1.38 !important;
+}
+
+html body .page--m3 .ranking-panel .top-list-head {
+  padding: 2px 2px 3px !important;
+}
+
+html body .page--m3 .ranking-panel .top-row {
+  height: 32px !important;
+  min-height: 32px !important;
+  flex: 0 0 32px !important;
+  padding: 0 2px !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint {
+  gap: 2px !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint > p {
+  line-height: 1.4 !important;
+}
+
+html body .page--m3 .reading-panel .hint-rule {
+  line-height: 1.3 !important;
+}
+
+html body .page--m3 .m3-province-panel .panel-head {
+  padding-bottom: 4px !important;
+}
+
+html body .page--m3 .m3-province-panel .panel-body {
+  padding-top: 2px !important;
+}
+
+html body .page--m3 .province-bars {
+  height: 70px !important;
+  gap: 10px !important;
+}
+
+html body .page--m3 .province-bar-track {
+  min-height: 30px !important;
+}
+
+html body .page--m3 .province-bar-item {
+  gap: 1px !important;
+}
+
+/* ---------------------------------------------------------------------- */
+/* M4                                                                      */
+/* ---------------------------------------------------------------------- */
+html body .page--m4 .m4-layout {
+  gap: 12px !important;
+}
+
+html body .page--m4 .m4-left,
+html body .page--m4 .m4-right {
+  gap: 10px !important;
+}
+
+html body .page--m4 .m4-left {
+  grid-template-rows: 86px auto auto !important;
+}
+
+html body .page--m4 .m4-stats {
+  gap: 8px !important;
+}
+
+html body .page--m4 .stat-block {
+  padding: 7px 11px !important;
+}
+
+html body .page--m4 .stat-block p {
+  line-height: 1.2 !important;
+}
+
+html body .page--m4 .stat-block strong {
+  line-height: 1.08 !important;
+  margin-top: 0 !important;
+}
+
+html body .page--m4 .stat-block span {
+  line-height: 1.25 !important;
+}
+
+html body .page--m4 .panel {
+  padding: 11px 13px !important;
+}
+
+html body .page--m4 .panel > .panel-head {
+  padding-bottom: 5px !important;
+}
+
+html body .page--m4 .museum-trend-panel .panel-head,
+html body .page--m4 .identity-panel .panel-head,
+html body .page--m4 .rank-panel .panel-head,
+html body .page--m4 .relics-panel .panel-head,
+html body .page--m4 .five-year-panel .panel-head {
+  padding: 2px 0 5px !important;
+}
+
+html body .page--m4 .m4-compare-bar {
+  padding: 4px 0 4px !important;
+  gap: 3px 10px !important;
+}
+
+html body .page--m4 .m4-compare-field label {
+  line-height: 1.2 !important;
+}
+
+html body .page--m4 .m4-compare-field select {
+  height: 34px !important;
+}
+
+html body .page--m4 .m4-compare-metric .segment {
+  height: 32px !important;
+  min-height: 32px !important;
+}
+
+html body .page--m4 .m4-compare-legend {
+  gap: 1px 10px !important;
+  line-height: 1.3 !important;
+}
+
+html body .page--m4 .line-chart-wrap,
+html body .page--m4.is-compare .line-chart-wrap {
+  flex: 0 0 auto !important;
+  height: 198px !important;
+  min-height: 0 !important;
+  max-height: 198px !important;
+}
+
+html body .page--m4.is-compare .line-chart-wrap {
+  height: 198px !important;
+}
+
+html body .page--m4 .year-scrubber {
+  padding: 1px 0 0 !important;
+  gap: 7px !important;
+}
+
+html body .page--m4 .year-scrubber-ticks {
+  margin-top: 1px !important;
+}
+
+html body .page--m4 .chart-caption {
+  padding: 4px 0 0 !important;
+}
+
+html body .page--m4 .chart-caption .caption-lines p {
+  line-height: 1.35 !important;
+}
+
+html body .page--m4 .caption-action .text-link {
+  line-height: 1.3 !important;
+}
+
+html body .page--m4 .five-year-panel .year-table-wrap {
+  flex: 0 0 auto !important;
+}
+
+html body .page--m4 .year-table th,
+html body .page--m4 .year-table td {
+  padding: 3px 6px !important;
+  line-height: 1.25 !important;
+}
+
+html body .page--m4 .year-table tbody tr {
+  height: 28px !important;
+}
+
+html body .page--m4 .year-button {
+  min-height: 24px !important;
+  padding: 0 6px !important;
+}
+
+html body .page--m4 .year-museum-bar {
+  height: 18px !important;
+  margin-right: 5px !important;
+}
+
+html body .page--m4 .table-footnote {
+  margin-top: 2px !important;
+  line-height: 1.35 !important;
+}
+
+html body .page--m4 .identity-panel,
+html body .page--m4 .rank-panel,
+html body .page--m4 .relics-panel {
+  min-height: 0 !important;
+  flex: 0 0 auto !important;
+}
+
+html body .page--m4 .identity-museum-bar {
+  height: 3px;
+  margin-bottom: 5px;
+}
+
+html body .page--m4 .identity-top {
+  min-height: 0 !important;
+  gap: 8px;
+}
+
+html body .page--m4 .identity-grid {
+  margin-top: 4px !important;
+  padding-top: 4px !important;
+  gap: 1px 10px !important;
+}
+
+html body .page--m4 .identity-grid div {
+  padding: 1px 0 !important;
+}
+
+html body .page--m4 .identity-grid dt,
+html body .page--m4 .identity-grid dd {
+  line-height: 1.35 !important;
+}
+
+html body .page--m4 .identity-address {
+  margin-top: 3px !important;
+  line-height: 1.35 !important;
+}
+
+html body .page--m4 .identity-note {
+  margin-top: 2px !important;
+  line-height: 1.35 !important;
+}
+
+html body .page--m4 .rank-scale {
+  padding-top: 28px !important;
+}
+
+html body .page--m4 .rank-caption {
+  margin-top: 3px !important;
+  line-height: 1.35 !important;
+}
+
+html body .page--m4 .rank-summary strong {
+  line-height: 1.05 !important;
+}
+
+html body .page--m4 .relic-list {
+  gap: 8px !important;
+}
+
+html body .page--m4 .relic-card {
+  gap: 3px !important;
+}
+
+html body .page--m4 .relic-foot {
+  margin-top: 4px !important;
+  line-height: 1.35 !important;
+}
+
+/* Second density pass after 1440×900 review */
+@media (min-width: 1001px) {
+  html body .page--m2 .page-header,
+  html body .page--m3 .page-header,
+  html body .page--m4 .page-header {
+    grid-template-columns: 226px minmax(0, 1fr) auto !important;
+    margin-bottom: 6px !important;
+    padding-bottom: 5px !important;
+  }
+
+  html body .app-main:has(.page--m2),
+  html body .app-main:has(.page--m3),
+  html body .app-main:has(.page--m4) {
+    padding-bottom: 8px !important;
+  }
+}
+
+/* M3 compact sidebar / bottom chart */
+html body .page--m3 .m3-layout {
+  gap: 13px !important;
+}
+
+html body .page--m3 .m3-aside {
+  gap: 12px !important;
+}
+
+html body .page--m3 .panel,
+html body .page--m3 .treemap-panel,
+html body .page--m3 .composition-panel,
+html body .page--m3 .ranking-panel,
+html body .page--m3 .reading-panel,
+html body .page--m3 .m3-bottom-row .m3-province-panel {
+  padding: 12px 14px !important;
+}
+
+html body .page--m3 .ranking-panel .top-row {
+  height: 30px !important;
+  min-height: 30px !important;
+  flex: 0 0 30px !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint {
+  position: relative;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 2px 10px !important;
+  align-items: start !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint > svg {
+  position: absolute;
+  right: 0;
+  top: 0;
+  margin: 0;
+}
+
+html body .page--m3 .reading-panel .treasure-hint > h3,
+html body .page--m3 .reading-panel .treasure-hint > p {
+  grid-column: 1 / -1 !important;
+  padding-right: 24px;
+}
+
+html body .page--m3 .reading-panel .treasure-hint .hint-rule {
+  width: auto !important;
+  margin: 0 !important;
+}
+
+html body .page--m3 .province-bars {
+  height: 62px !important;
+}
+
+html body .page--m3 .province-bar-track {
+  min-height: 26px !important;
+}
+
+html body .page--m3 .treemap-panel .chart-caption {
+  padding-top: 4px !important;
+}
+
+/* M4 compact header, chart and five-year table */
+html body .page--m4 .m4-left,
+html body .page--m4 .m4-right {
+  gap: 11px !important;
+}
+
+html body .page--m4 .m4-left {
+  grid-template-rows: 82px auto auto !important;
+}
+
+html body .page--m4 .line-chart-wrap,
+html body .page--m4.is-compare .line-chart-wrap {
+  height: 178px !important;
+  max-height: 178px !important;
+}
+
+html body .page--m4 .year-table th,
+html body .page--m4 .year-table td {
+  padding: 2px 6px !important;
+}
+
+html body .page--m4 .year-table tbody tr {
+  height: 26px !important;
+}
+
+html body .page--m4 .year-button {
+  min-height: 22px !important;
+}
+
+html body .page--m4 .table-footnote {
+  margin-top: 1px !important;
+  line-height: 1.3 !important;
+}
+
+html body .page--m4 .year-scrubber {
+  padding-top: 0 !important;
+}
+
+html body .page--m4 .chart-caption {
+  padding-top: 3px !important;
+}
+
+html body .page--m4 .chart-caption .caption-lines p {
+  line-height: 1.3 !important;
+}
+
+/* Third density pass: ensure M3/M4 fit a 1440×900 desktop viewport */
+html body .page--m3 .panel,
+html body .page--m3 .treemap-panel,
+html body .page--m3 .composition-panel,
+html body .page--m3 .ranking-panel,
+html body .page--m3 .reading-panel {
+  padding: 9px 13px !important;
+}
+
+html body .page--m3 .ranking-panel .top-row {
+  height: 28px !important;
+  min-height: 28px !important;
+  flex: 0 0 28px !important;
+}
+
+html body .page--m3 .composition-panel .composition-caption {
+  margin-top: 3px !important;
+  padding-top: 3px !important;
+  line-height: 1.28 !important;
+}
+
+html body .page--m3 .donut-legend > div {
+  padding: 2px 0 !important;
+}
+
+html body .page--m3 .reading-panel .panel-head {
+  padding-bottom: 2px !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint {
+  gap: 0 10px !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint h3 {
+  line-height: 1.22 !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint > p {
+  line-height: 1.28 !important;
+}
+
+html body .page--m3 .reading-panel .hint-rule {
+  line-height: 1.2 !important;
+}
+
+html body .page--m3 .m3-bottom-row .m3-province-panel {
+  padding: 8px 14px 7px !important;
+}
+
+html body .page--m3 .province-bars {
+  height: 58px !important;
+}
+
+html body .page--m3 .province-bar-track {
+  min-height: 22px !important;
+}
+
+html body .page--m3 .treemap-panel .chart-caption {
+  padding-top: 3px !important;
+}
+
+html body .page--m3 .chart-caption .caption-lines p {
+  line-height: 1.32 !important;
+}
+
+html body .page--m3 .treemap-head {
+  padding-bottom: 3px !important;
+}
+
+/* M4: tighten overhead so the chart can keep a usable height */
+@media (min-width: 1001px) {
+  html body .app-main:has(.page--m4) {
+    padding-top: 10px !important;
+    padding-bottom: 6px !important;
+  }
+
+  html body .page--m4 .page-header {
+    margin-bottom: 4px !important;
+    padding-bottom: 4px !important;
+  }
+}
+
+html body .page--m4 .m4-left {
+  grid-template-rows: 78px auto auto !important;
+  gap: 9px !important;
+}
+
+html body .page--m4 .m4-right {
+  gap: 9px !important;
+}
+
+html body .page--m4 .stat-block {
+  padding: 5px 11px !important;
+}
+
+html body .page--m4 .panel {
+  padding: 9px 12px !important;
+}
+
+html body .page--m4 .museum-trend-panel .panel-head,
+html body .page--m4 .identity-panel .panel-head,
+html body .page--m4 .rank-panel .panel-head,
+html body .page--m4 .relics-panel .panel-head,
+html body .page--m4 .five-year-panel .panel-head {
+  padding: 1px 0 4px !important;
+}
+
+html body .page--m4 .m4-compare-bar {
+  padding: 3px 0 3px !important;
+  gap: 2px 8px !important;
+}
+
+html body .page--m4 .m4-compare-legend {
+  line-height: 1.2 !important;
+}
+
+html body .page--m4 .line-chart-wrap,
+html body .page--m4.is-compare .line-chart-wrap {
+  height: 218px !important;
+  max-height: 218px !important;
+}
+
+html body .page--m4 .chart-caption {
+  padding-top: 2px !important;
+}
+
+html body .page--m4 .chart-caption .caption-lines p {
+  line-height: 1.25 !important;
+}
+
+html body .page--m4 .year-table th,
+html body .page--m4 .year-table td {
+  padding: 1px 6px !important;
+}
+
+html body .page--m4 .year-table tbody tr {
+  height: 24px !important;
+}
+
+html body .page--m4 .year-button {
+  min-height: 21px !important;
+}
+
+html body .page--m4 .table-footnote {
+  margin-top: 0 !important;
+  line-height: 1.25 !important;
+}
+
+html body .page--m4 .five-year-panel {
+  padding-top: 8px !important;
+  padding-bottom: 7px !important;
+}
+
+/* M3 bottom province chart: final compact sizing */
+html body .page--m3 .m3-bottom-row .m3-province-panel {
+  padding: 4px 14px 4px !important;
+}
+
+html body .page--m3 .m3-province-panel .panel-head {
+  padding-bottom: 2px !important;
+}
+
+html body .page--m3 .m3-province-panel .panel-title {
+  line-height: 1.2;
+}
+
+html body .page--m3 .m3-province-panel .panel-body {
+  padding-top: 1px !important;
+}
+
+html body .page--m3 .province-bars {
+  height: 50px !important;
+}
+
+html body .page--m3 .province-bar-item {
+  gap: 0 !important;
+}
+
+html body .page--m3 .province-bar-track {
+  min-height: 16px !important;
+}
+
+html body .page--m3 .reading-panel .panel-head {
+  padding-bottom: 0 !important;
+}
+
+html body .page--m3 .ranking-panel .panel-head,
+html body .page--m3 .composition-panel .panel-head {
+  padding-bottom: 4px !important;
+}
+
+/* M3 reading card final compaction */
+html body .page--m3 .reading-panel {
+  padding: 6px 12px 7px !important;
+}
+
+html body .page--m3 .reading-panel .panel-head {
+  padding: 0 0 1px !important;
+}
+
+html body .page--m3 .reading-panel .panel-title {
+  line-height: 1.2;
+}
+
+html body .page--m3 .reading-panel .treasure-hint {
+  gap: 0 8px !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint h3 {
+  margin: 0;
+  line-height: 1.18 !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint > p {
+  line-height: 1.22 !important;
+}
+
+html body .page--m3 .reading-panel .hint-rule {
+  line-height: 1.15 !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint > svg {
+  display: none;
+}
+
+/* Final M3 fit: tighter page header + very compact bottom strip */
+@media (min-width: 1001px) {
+  html body .page--m3 .page-header {
+    grid-template-columns: 176px minmax(0, 1fr) auto !important;
+  }
+}
+
+html body .page--m3 .m3-bottom-row .m3-province-panel {
+  padding: 3px 14px 3px !important;
+}
+
+html body .page--m3 .m3-province-panel .panel-title {
+  line-height: 1.12;
+}
+
+html body .page--m3 .province-bars {
+  height: 42px !important;
+}
+
+html body .page--m3 .province-bar-track {
+  min-height: 10px !important;
+}
+
+html body .page--m3 .province-bar-item {
+  line-height: 1.1;
+}
+
+@media (min-width: 1001px) {
+  html body .page--m3 .page-header {
+    grid-template-columns: 140px minmax(0, 1fr) auto !important;
+    column-gap: 10px !important;
+  }
+}
+
+html body .page--m2 .page-summary,
+html body .page--m3 .page-summary,
+html body .page--m4 .page-summary {
+  max-width: none !important;
+}
+
+/* Final M3 density: trim sidebar cards so full bottom chart is inside 900px */
+html body .page--m3 .composition-panel,
+html body .page--m3 .ranking-panel {
+  padding: 6px 12px 6px !important;
+}
+
+html body .page--m3 .composition-panel .panel-head,
+html body .page--m3 .ranking-panel .panel-head {
+  padding-bottom: 2px !important;
+}
+
+html body .page--m3 .composition-panel .composition-caption {
+  margin-top: 2px !important;
+  padding-top: 2px !important;
+  line-height: 1.2 !important;
+}
+
+html body .page--m3 .ranking-panel .top-list-head {
+  padding: 1px 2px 2px !important;
+}
+
+html body .page--m3 .ranking-panel .top-row {
+  height: 26px !important;
+  min-height: 26px !important;
+  flex: 0 0 26px !important;
+}
+
+html body .page--m3 .reading-panel {
+  padding: 4px 12px 5px !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint h3 {
+  line-height: 1.12 !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint > p {
+  line-height: 1.16 !important;
+}
+
+html body .page--m3 .reading-panel .hint-rule {
+  line-height: 1.12 !important;
+}
+
+/* M3 detail popover compaction (keep all content, still <= 1/3 of treemap area) */
+html body .page--m3 .tile-popover {
+  padding: 9px 12px 10px !important;
+  max-height: 80vh;
+}
+
+html body .page--m3 .tile-popover-chart {
+  margin-top: 2px !important;
+}
+
+html body .page--m3 .tile-popover-chart svg {
+  height: 160px !important;
+  width: 100% !important;
+}
+
+html body .page--m3 .tile-popover-current {
+  margin-top: 4px !important;
+  padding: 6px 8px !important;
+}
+
+html body .page--m3 .tile-popover-current-head {
+  margin-bottom: 2px !important;
+}
+
+html body .page--m3 .tile-popover-yoy {
+  margin-top: 4px !important;
+  padding: 5px 8px !important;
+}
+
+html body .page--m3 .tile-popover-yoy-head {
+  margin-bottom: 2px !important;
+}
+
+html body .page--m3 .tile-popover-note {
+  margin: 3px 0 0 !important;
+  line-height: 1.25 !important;
+}
+
+html body .page--m3 .tile-popover-link {
+  margin-top: 4px !important;
+  padding: 4px 10px !important;
+}
+
+html body .page--m3 .tile-popover-head {
+  gap: 8px !important;
+}
+
+/* M3 final 7px trim for exact 1440×900 main viewport fit */
+html body .page--m3 .m3-bottom-row .m3-province-panel {
+  padding: 2px 14px 2px !important;
+}
+
+html body .page--m3 .province-bars {
+  height: 36px !important;
+}
+
+html body .page--m3 .province-bar-track {
+  min-height: 6px !important;
+}
+
+html body .page--m3 .composition-panel,
+html body .page--m3 .ranking-panel {
+  padding: 3px 12px 4px !important;
+}
+
+html body .page--m3 .reading-panel {
+  padding: 2px 12px 3px !important;
+}
+
+/* ====================================================================== */
+/* R37 · M3 bottom alignment + M4 responsive chart / shared year axis      */
+/* Only layout geometry, spacing and alignment change.                     */
+/* ====================================================================== */
+
+/* M3: one column pair per row, equal-height sidebar, reading card stretches
+   so its bottom edge lines up with the treemap card. Card paddings unified. */
+html body .page--m3 .panel,
+html body .page--m3 .treemap-panel,
+html body .page--m3 .composition-panel,
+html body .page--m3 .ranking-panel,
+html body .page--m3 .reading-panel,
+html body .page--m3 .m3-bottom-row .m3-province-panel {
+  padding: 5px 12px !important;
+}
+
+@media (min-width: 1001px) {
+  html body .page--m3 .m3-layout {
+    column-gap: 16px !important;
+    row-gap: 13px !important;
+    align-items: stretch !important;
+  }
+
+  html body .page--m3 .m3-main {
+    align-self: stretch !important;
+  }
+
+  html body .page--m3 .m3-aside {
+    align-self: stretch !important;
+    height: auto !important;
+    min-height: 0 !important;
+    gap: 12px !important;
+  }
+
+  html body .page--m3 .composition-panel,
+  html body .page--m3 .ranking-panel {
+    flex: 0 0 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m3 .reading-panel {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  html body .page--m3 .reading-panel .panel-body {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+    overflow: visible !important;
+  }
+}
+
+html body .page--m3 .reading-panel .treasure-hint {
+  align-content: start !important;
+  justify-content: flex-start !important;
+}
+
+/* M4: chart fills the available width; SVG units = CSS pixels. */
+html body .page--m4 .line-chart-wrap,
+html body .page--m4.is-compare .line-chart-wrap {
+  height: 204px !important;
+  max-height: 204px !important;
+  min-height: 0 !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* Right rail cards start at the column edge so the enlarged chart's right
+   boundary lines up with the identity / rank / relics rail. */
+html body .page--m4 .m4-right {
+  padding-left: 0 !important;
+  border-left: 0 !important;
+}
+
+html body .page--m4 .line-chart-wrap .single-line-chart {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+html body .page--m4 .single-line-chart .year-axis-label {
+  cursor: pointer;
+  user-select: none;
+}
+
+html body .page--m4 .single-line-chart .trend-point {
+  transition: opacity 160ms ease;
+}
+
+html body .page--m4 .single-line-chart .trend-point:not(.is-current) {
+  opacity: 0.4;
+}
+
+html body .page--m4 .single-line-chart .year-grid:not(.is-current) {
+  opacity: 0.6;
+}
+
+/* M4 year scrubber: same horizontal container and padding as the chart plot.
+   Every tick and the thumb are positioned from the shared yearPositions. */
+html body .page--m4 .year-scrubber {
+  display: block !important;
+  position: relative;
+  flex: 0 0 auto !important;
+  padding: 0 0 1px !important;
+  gap: 0 !important;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+html body .page--m4 .year-scrubber-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 1px;
+  line-height: 1.15;
+}
+
+html body .page--m4 .year-scrubber-label {
+  min-width: 0;
+  line-height: 1.15 !important;
+}
+
+html body .page--m4 .year-scrubber-current {
+  min-width: 0 !important;
+  line-height: 1.15 !important;
+}
+
+html body .page--m4 .year-scrubber-track {
+  position: relative;
+  width: 100% !important;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex: none !important;
+}
+
+html body .page--m4 .year-scrubber input[type='range'] {
+  box-sizing: border-box !important;
+  display: block;
+  width: calc(100% - var(--plot-left, 50px) - var(--plot-right, 16px) + 16px) !important;
+  margin: 0 0 0 calc(var(--plot-left, 50px) - 8px) !important;
+  height: 18px !important;
+  background: transparent !important;
+}
+
+html body .page--m4 .year-scrubber input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    transparent 0,
+    transparent 8px,
+    var(--gold) 8px,
+    var(--gold) var(--year-progress, 8px),
+    var(--line-strong) var(--year-progress, 8px),
+    var(--line-strong) calc(100% - 8px),
+    transparent calc(100% - 8px),
+    transparent 100%
+  );
+}
+
+html body .page--m4 .year-scrubber input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  margin-top: -6px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: none;
+  opacity: 0;
+}
+
+html body .page--m4 .year-scrubber input[type='range']::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    transparent 0,
+    transparent 8px,
+    var(--gold) 8px,
+    var(--gold) var(--year-progress, 8px),
+    var(--line-strong) var(--year-progress, 8px),
+    var(--line-strong) calc(100% - 8px),
+    transparent calc(100% - 8px),
+    transparent 100%
+  );
+}
+
+html body .page--m4 .year-scrubber input[type='range']::-moz-range-progress {
+  background: transparent;
+}
+
+html body .page--m4 .year-scrubber input[type='range']::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: none;
+  opacity: 0;
+}
+
+html body .page--m4 .year-scrubber-thumb {
+  position: absolute;
+  top: 1px;
+  z-index: 2;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--surface);
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 1px var(--gold-deep), 0 2px 5px rgba(37, 42, 41, 0.18);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+html body .page--m4 .year-scrubber-ticks {
+  position: relative !important;
+  display: block !important;
+  height: 15px;
+  margin-top: -2px !important;
+  padding: 0 !important;
+  color: var(--ink-4);
+  line-height: 1.2;
+}
+
+html body .page--m4 .year-scrubber-ticks button {
+  position: absolute;
+  top: 0;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink-4);
+  font-family: inherit;
+  font-size: 12.5px !important;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transform: translateX(-50%);
+}
+
+html body .page--m4 .year-scrubber-ticks button.is-current {
+  color: var(--gold-deep);
+  font-weight: 700;
+}
+
+html body .page--m4 .year-scrubber-ticks button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* Compare popover: allow the YoY amount + percent line to wrap cleanly. */
+html body .page--m4 .m4-compare-popover .compare-party .compare-yoy {
+  white-space: normal;
+  line-height: 1.3;
+}
+
+/* M3 small / medium screens: sidebar drops below the treemap in one full-width
+   column; no forced bottom alignment on narrow screens. */
+@media (max-width: 1000px) {
+  html body .page--m3 .m3-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas:
+      "main"
+      "aside"
+      "bottom" !important;
+    gap: 16px !important;
+    align-items: start !important;
+  }
+
+  html body .page--m3 .m3-main {
+    width: 100%;
+    align-self: stretch !important;
+  }
+
+  html body .page--m3 .m3-aside {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100%;
+    align-self: stretch !important;
+    height: auto !important;
+    min-height: 0 !important;
+    gap: 12px !important;
+  }
+
+  html body .page--m3 .composition-panel,
+  html body .page--m3 .ranking-panel,
+  html body .page--m3 .reading-panel {
+    flex: 0 0 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m3 .reading-panel .panel-body {
+    flex: 0 0 auto !important;
+    height: auto !important;
+    justify-content: flex-start !important;
+    overflow: visible !important;
+  }
+}
+
+/* M3 wide desktop viewports: keep the treemap row inside one screen; the
+   SVG layout aspect ratio follows its rendered box (measured in React), so
+   tiles fill the card without distortion and the sidebar still aligns. */
+@media (min-width: 1400px) and (min-height: 1000px) {
+  html body .page--m3 .m3-layout {
+    grid-template-rows: calc(100vh - 296px) auto !important;
+  }
+}
+
+/* ====================================================================== */
+/* R38 · M4 chart-click comparison popover (table layout, gold highlight)  */
+/* ====================================================================== */
+html body .page--m4 .m4-compare-popover {
+  width: 380px;
+  min-width: 360px;
+  max-width: min(400px, calc(100vw - 20px));
+  min-height: 180px;
+  max-height: min(84vh, 660px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 14px 16px 12px !important;
+  border: 1px solid rgba(217, 164, 65, 0.95) !important;
+  border-radius: 14px !important;
+  background: linear-gradient(180deg, #fffdf8, #fbf5e9) !important;
+  box-shadow:
+    0 0 0 1px rgba(217, 164, 65, 0.24),
+    0 0 18px rgba(217, 164, 65, 0.26),
+    0 16px 38px rgba(62, 44, 22, 0.24) !important;
+  display: flex !important;
+  flex-direction: column;
+  gap: 7px !important;
+  color: var(--ink);
+}
+
+html body .page--m4 .m4-compare-popover-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding-right: 34px;
+}
+
+html body .page--m4 .m4-compare-popover-title {
+  min-width: 0;
+}
+
+html body .page--m4 .m4-compare-popover-head .panel-eyebrow {
+  margin: 0 0 1px !important;
+  color: var(--ink-3);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+html body .page--m4 .m4-compare-popover-head h3 {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 19px !important;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+}
+
+html body .page--m4 .m4-compare-popover-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(47, 107, 94, 0.08);
+  color: var(--ink-3);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+html body .page--m4 .m4-compare-popover .compare-card-bars {
+  margin: 0 !important;
+  height: 4px;
+  flex: 0 0 auto;
+}
+
+html body .page--m4 .m4-compare-popover .compare-card-head {
+  gap: 6px 8px;
+  padding-bottom: 1px !important;
+  margin: 0;
+  font-size: 12.5px !important;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+html body .page--m4 .m4-compare-popover .compare-card-metrics {
+  display: block !important;
+  flex: 0 0 auto !important;
+  gap: 0 !important;
+  min-height: 0;
+}
+
+html body .page--m4 .m4-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 13px;
+}
+
+html body .page--m4 .m4-compare-table .m4-compare-col-metric {
+  width: 24%;
+}
+
+html body .page--m4 .m4-compare-table .m4-compare-col-party {
+  width: 26%;
+}
+
+html body .page--m4 .m4-compare-table .m4-compare-col-diff {
+  width: 24%;
+}
+
+html body .page--m4 .m4-compare-table th,
+html body .page--m4 .m4-compare-table td {
+  padding: 4px 3px !important;
+  border-bottom: 1px solid rgba(222, 211, 192, 0.68);
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 13px !important;
+  line-height: 1.3;
+  text-align: center;
+  vertical-align: top;
+  white-space: normal;
+}
+
+html body .page--m4 .m4-compare-table thead th {
+  padding: 2px 2px 5px !important;
+  border-bottom: 1px solid rgba(196, 180, 154, 0.7);
+  color: var(--ink-3);
+  font-size: 12.5px !important;
+  font-weight: 650;
+  line-height: 1.25;
+  vertical-align: bottom;
+}
+
+html body .page--m4 .m4-compare-table thead th:first-child,
+html body .page--m4 .m4-compare-table tbody th {
+  text-align: left;
+}
+
+html body .page--m4 .m4-compare-table thead th > span {
+  display: block;
+}
+
+html body .page--m4 .m4-compare-table .m4-compare-th-name {
+  color: var(--ink-2);
+  font-size: 12px !important;
+  font-weight: 600;
+  white-space: normal;
+}
+
+html body .page--m4 .m4-compare-table tbody tr.compare-metric-row {
+  padding: 0 !important;
+}
+
+html body .page--m4 .m4-compare-table tbody tr.compare-metric-row.is-active {
+  background: rgba(215, 170, 78, 0.15);
+}
+
+html body .page--m4 .m4-compare-table tbody tr:last-child th,
+html body .page--m4 .m4-compare-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+html body .page--m4 .m4-compare-metric-label {
+  padding-left: 0 !important;
+  color: var(--ink-2);
+  font-weight: 600;
+}
+
+html body .page--m4 .m4-compare-metric-label b {
+  display: block;
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+html body .page--m4 .m4-compare-metric-label small {
+  display: block;
+  color: var(--ink-3);
+  font-size: 12px !important;
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+html body .page--m4 .m4-compare-num {
+  display: block;
+  color: var(--ink-strong);
+  font-size: 14px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+html body .page--m4 .m4-compare-table .compare-yoy {
+  display: block;
+  margin-top: 1px;
+  color: var(--ink-3) !important;
+  font-size: 12px !important;
+  font-style: normal;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+html body .page--m4 .m4-compare-diff {
+  display: block;
+  font-size: 14px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+html body .page--m4 .m4-compare-diff.is-positive {
+  color: #2F6F66;
+}
+
+html body .page--m4 .m4-compare-diff.is-negative {
+  color: #C0462F;
+}
+
+html body .page--m4 .m4-compare-popover .compare-card-foot {
+  margin: 0 !important;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(196, 180, 154, 0.65);
+  color: var(--ink-3);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+html body .page--m4 .m4-compare-popover-link {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #2F6F66;
+  color: #fffaf0;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+}
+
+html body .page--m4 .m4-compare-popover-link:hover,
+html body .page--m4 .m4-compare-popover-link:focus-visible {
+  filter: brightness(1.06);
+  outline: 2px solid rgba(217, 164, 65, 0.8);
+  outline-offset: 1px;
+}
+
+@media (max-width: 1366px) {
+  html body .page--m4 .m4-compare-popover {
+    width: 360px;
+    min-width: 360px;
+    max-width: min(390px, calc(100vw - 20px));
+  }
+}
+
+@media (max-width: 700px) {
+  html body .page--m4 .m4-compare-popover {
+    width: min(90vw, 360px) !important;
+    min-width: 0 !important;
+    max-width: 90vw !important;
+    padding: 12px 12px 10px !important;
+  }
+
+  html body .page--m4 .m4-compare-table th,
+  html body .page--m4 .m4-compare-table td {
+    padding-left: 2px !important;
+    padding-right: 2px !important;
+  }
+
+  html body .page--m4 .m4-compare-table .compare-yoy {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 360px) {
+  html body .page--m4 .m4-compare-num,
+  html body .page--m4 .m4-compare-diff {
+    white-space: normal;
+  }
+}
+
+/* ====================================================================== */
+/* R39 · M4 chart / five-year table height redistribution (approx. 3 : 1)  */
+/* Only internal module heights and spacing change; fonts stay unchanged.  */
+/* ====================================================================== */
+html body .page--m4 .m4-left {
+  row-gap: 6px !important;
+}
+
+html body .page--m4 .five-year-panel {
+  margin-top: 6px !important;
+}
+
+html body .page--m4 .line-chart-wrap,
+html body .page--m4.is-compare .line-chart-wrap {
+  height: 238px !important;
+  max-height: 238px !important;
+}
+
+html body .page--m4 .five-year-panel {
+  padding: 1px 12px 1px !important;
+}
+
+html body .page--m4 .five-year-panel .panel-head {
+  align-items: center !important;
+  padding: 0 0 6px !important;
+}
+
+html body .page--m4 .five-year-panel .panel-head > div:first-child {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+}
+
+html body .page--m4 .five-year-panel .panel-head .panel-eyebrow {
+  margin: 0 !important;
+  line-height: 1.1 !important;
+}
+
+html body .page--m4 .five-year-panel .panel-head .panel-title {
+  line-height: 1.05 !important;
+}
+
+html body .page--m4 .five-year-panel .panel-head .panel-mini-count {
+  line-height: 1.2 !important;
+}
+
+html body .page--m4 .five-year-panel .panel-body {
+  padding: 0 !important;
+}
+
+html body .page--m4 .year-table-wrap {
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+}
+
+html body .page--m4 .year-table thead th {
+  padding: 0 6px !important;
+  line-height: 1.05 !important;
+}
+
+html body .page--m4 .year-table tbody td,
+html body .page--m4 .year-table tbody th {
+  padding: 0 6px !important;
+  line-height: 1.2 !important;
+}
+
+html body .page--m4 .year-table tbody tr {
+  height: 20px !important;
+}
+
+html body .page--m4 .year-button {
+  min-height: 18px !important;
+  padding: 0 4px !important;
+  line-height: 1.1 !important;
+}
+
+html body .page--m4 .year-museum-bar {
+  height: 14px !important;
+  margin-right: 4px !important;
+}
+
+html body .page--m4 .table-footnote {
+  margin-top: 8px !important;
+  line-height: 1.15 !important;
+}
+
+/* R39: keep the chart/table block filling the same column height on desktop
+   so caption wrapping differences never leave a gap or change the page bottom. */
+@media (min-width: 1001px) and (min-height: 850px) {
+  html body .page--m4 {
+    height: calc(100% + 6px) !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m4 .m4-layout {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    align-items: stretch !important;
+  }
+
+  html body .page--m4 .m4-left {
+    grid-template-rows: 78px minmax(0, 1fr) auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m4 .museum-trend-panel {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m4 .museum-trend-panel .panel-body {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  html body .page--m4 .line-chart-wrap,
+  html body .page--m4.is-compare .line-chart-wrap {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 238px !important;
+  }
+}
+
+/* R40: M3 bottom-row baseline alignment + 6–8px visual gaps + caption spacing */
+html body .page--m3 .treemap-wrap {
+  padding-bottom: 0 !important;
+}
+
+html body .page--m3 .treemap-panel .chart-caption {
+  margin-top: 17px !important;
+  padding-top: 0 !important;
+}
+
+html body .page--m3 .treemap-panel .chart-caption .caption-lines p {
+  line-height: 1.15 !important;
+}
+
+/* Preserve the 1440×900 one-screen layout and module positions while the
+   caption block gains its 20px+ breathing room above the footer line. */
+@media (min-width: 1001px) and (max-width: 1480px) and (min-height: 850px) {
+  html body .page--m3 .m3-layout {
+    grid-template-rows: calc(100vh - 296px) auto !important;
+  }
+}
+
+/* R40: compact bottom tile role label fits its narrow column without clipping */
+html body .page--m3 .treemap-tile .tile-role {
+  letter-spacing: 0 !important;
+}
+
+/* ====================================================================== */
+/* R41 · M3 reading card auto height + right-column-driven treemap height  */
+/* ====================================================================== */
+@media (min-width: 1001px) {
+  html body .page--m3 .m3-layout {
+    grid-template-rows: auto auto !important;
+    align-items: stretch !important;
+    column-gap: 16px !important;
+    row-gap: 13px !important;
+  }
+
+  /* Right column defines the row height; cards stack at natural height. */
+  html body .page--m3 .m3-aside {
+    align-self: stretch !important;
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  html body .page--m3 .composition-panel,
+  html body .page--m3 .ranking-panel,
+  html body .page--m3 .reading-panel {
+    flex: 0 0 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  /* Left treemap takes the exact height of the trimmed right column. */
+  html body .page--m3 .m3-main {
+    position: relative !important;
+    align-self: stretch !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  html body .page--m3 .m3-main > .treemap-panel {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+}
+
+/* Reading hint: natural content height with 16–18px top/bottom padding. */
+html body .page--m3 .reading-panel {
+  padding: 16px 12px !important;
+}
+
+html body .page--m3 .reading-panel .panel-body {
+  flex: 0 0 auto !important;
+  height: auto !important;
+  justify-content: flex-start !important;
+  overflow: visible !important;
+}
+
+html body .page--m3 .reading-panel .treasure-hint {
+  height: auto !important;
+  min-height: 0 !important;
+  align-content: start !important;
+  justify-content: flex-start !important;
+}
+
+/* Right rail content compaction so the auto-height stack keeps the page
+   height and the 1440×900 single-screen fit unchanged. */
+html body .page--m3 .composition-panel,
+html body .page--m3 .ranking-panel {
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+}
+
+html body .page--m3 .composition-panel .panel-head,
+html body .page--m3 .ranking-panel .panel-head {
+  align-items: center !important;
+  padding: 0 0 2px !important;
+}
+
+html body .page--m3 .composition-panel .panel-head > div:first-child,
+html body .page--m3 .ranking-panel .panel-head > div:first-child {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+}
+
+html body .page--m3 .composition-panel .panel-head .panel-eyebrow,
+html body .page--m3 .ranking-panel .panel-head .panel-eyebrow {
+  margin: 0 !important;
+  line-height: 1.1 !important;
+}
+
+html body .page--m3 .composition-panel .panel-head .panel-title,
+html body .page--m3 .ranking-panel .panel-head .panel-title {
+  line-height: 1.1 !important;
+}
+
+html body .page--m3 .composition-panel .panel-head .panel-mini-count,
+html body .page--m3 .ranking-panel .panel-head .panel-mini-count {
+  line-height: 1.2 !important;
+}
+
+html body .page--m3 .composition-panel .composition-caption {
+  margin-top: 1px !important;
+  padding-top: 1px !important;
+  line-height: 1.08 !important;
+}
+
+html body .page--m3 .ranking-panel .top-row {
+  height: 25px !important;
+  min-height: 25px !important;
+  flex: 0 0 25px !important;
+}
+
+/* Compact treemap detail popover to keep its area within 1/3 of the
+   right-column-driven treemap card while preserving all fields. */
+html body .page--m3 .tile-popover {
+  padding: 7px 12px 8px !important;
+}
+
+html body .page--m3 .tile-popover-chart {
+  margin-top: 2px !important;
+}
+
+html body .page--m3 .tile-popover-chart svg {
+  height: 108px !important;
+  width: 100% !important;
+}
+
+html body .page--m3 .tile-popover-current {
+  margin-top: 2px !important;
+  padding: 4px 8px !important;
+}
+
+html body .page--m3 .tile-popover-yoy {
+  margin-top: 2px !important;
+  padding: 4px 8px !important;
+}
+
+html body .page--m3 .tile-popover-note {
+  margin: 2px 0 0 !important;
+}
+
+html body .page--m3 .tile-popover-link {
+  margin-top: 3px !important;
+  height: 30px !important;
+  padding: 0 10px !important;
+}
+
+/* R42: ranking card keeps 5-row footprint with blank placeholder rows;
+   compact treemap detail popover header/spacing to stay <= 1/3 of card. */
+html body .page--m3 .ranking-panel .top-row--empty {
+  pointer-events: none;
+  visibility: visible;
+  background: transparent;
+}
+
+html body .page--m3 .ranking-panel .top-row--empty > * {
+  visibility: hidden;
+}
+
+html body .page--m3 .tile-popover {
+  padding: 5px 12px 6px !important;
+}
+
+html body .page--m3 .tile-popover-head {
+  gap: 6px !important;
+  padding-right: 22px !important;
+}
+
+html body .page--m3 .tile-popover-title {
+  display: grid !important;
+  grid-template-columns: auto auto;
+  align-items: center;
+  justify-content: start;
+  gap: 0 6px !important;
+}
+
+html body .page--m3 .tile-popover-title .tile-popover-province {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0 !important;
+}
+
+html body .page--m3 .tile-popover-title h3 {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+
+html body .page--m3 .tile-popover-title .tile-popover-role {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0 !important;
+  align-self: center;
+}
+
+html body .page--m3 .tile-popover-chart {
+  margin-top: 1px !important;
+}
+
+html body .page--m3 .tile-popover-current {
+  margin-top: 2px !important;
+  padding: 2px 8px !important;
+}
+
+html body .page--m3 .tile-popover-current-head {
+  margin-bottom: 0 !important;
+}
+
+html body .page--m3 .tile-popover-current-grid dt {
+  line-height: 1.2 !important;
+}
+
+html body .page--m3 .tile-popover-current-grid dd {
+  line-height: 1.25 !important;
+}
+
+html body .page--m3 .tile-popover-yoy {
+  margin-top: 2px !important;
+  padding: 2px 8px !important;
+}
+
+html body .page--m3 .tile-popover-yoy-head {
+  margin-bottom: 0 !important;
+}
+
+html body .page--m3 .tile-popover-yoy .tile-popover-stats dd {
+  margin-top: 0 !important;
+  line-height: 1.25 !important;
+}
+
+html body .page--m3 .tile-popover-note {
+  margin: 1px 0 0 !important;
+}
+
+html body .page--m3 .tile-popover-link {
+  margin-top: 2px !important;
+  height: 26px !important;
+  padding: 0 10px !important;
+}
+
+/* R44: keep treemap popover <= 1/3 of the shorter right-column-driven card */
+html body .page--m3 .tile-popover-icon {
+  width: 30px !important;
+  height: 30px !important;
+}
+
+html body .page--m3 .tile-popover-chart svg {
+  height: 90px !important;
+}
+
+html body .page--m3 .tile-popover-link {
+  min-height: 26px !important;
+  height: 26px !important;
+}
+
+html body .page--m3 .tile-popover-current {
+  padding: 2px 8px !important;
+}
+
+html body .page--m3 .tile-popover-current-grid {
+  gap: 2px 8px !important;
+}
+
+html body .page--m3 .tile-popover-current-grid > div {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+html body .page--m3 .tile-popover-current-grid dd {
+  margin-top: 0 !important;
+}
+
+html body .page--m3 .tile-popover-yoy .tile-popover-stats {
+  gap: 2px 8px !important;
+}
+
+html body .page--m3 .tile-popover-yoy .tile-popover-stats > div {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+html body .page--m3 .tile-popover-yoy .tile-popover-stats {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+html body .page--m3 .tile-popover-current-grid > div,
+html body .page--m3 .tile-popover-yoy .tile-popover-stats > div {
+  flex-direction: row !important;
+  align-items: baseline !important;
+}
+
+/* ====================================================================== */
+/* R45 · M3 fill page height at preserved module ratio; M2 legend toolbar */
+/* ====================================================================== */
+@media (min-width: 1001px) {
+  html body .page--m3 {
+    height: calc(100% + 6px) !important;
+    min-height: 0 !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  html body .page--m3 .m3-layout {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    grid-template-rows: minmax(0, 3fr) minmax(0, 1fr) !important;
+    align-items: stretch !important;
+  }
+
+  html body .page--m3 .m3-main {
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m3 .m3-aside {
+    align-self: stretch !important;
+    height: auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  html body .page--m3 .composition-panel {
+    flex: 54 1 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m3 .ranking-panel {
+    flex: 46 1 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  html body .page--m3 .composition-panel .panel-body {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+  }
+
+  html body .page--m3 .ranking-panel .panel-body {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  html body .page--m3 .ranking-panel .top-list {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    justify-content: space-between !important;
+  }
+
+  html body .page--m3 .m3-bottom-row {
+    height: 100% !important;
+    min-height: 0 !important;
+    display: flex !important;
+  }
+
+  html body .page--m3 .m3-bottom-row .m3-province-panel {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  html body .page--m3 .m3-province-panel .panel-body {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding-top: 1px !important;
+  }
+
+  html body .page--m3 .province-bars {
+    flex: 1 1 auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    align-items: end !important;
+  }
+}
+
+html body .page--m2 .m2-chart-head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  padding-bottom: 6px !important;
+}
+
+html body .page--m2 .m2-chart-controls {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+  gap: 10px !important;
+  flex: 1 1 auto !important;
+  width: 100%;
+  min-width: 0;
+}
+
+html body .page--m2 .m2-legend-board {
+  margin: 0 !important;
+  padding: 4px 8px !important;
+  gap: 3px 8px !important;
+  flex: 1 1 auto !important;
+  min-width: 0;
+  flex-wrap: nowrap !important;
+  justify-content: flex-start !important;
+}
+
+html body .page--m2 .m2-legend-board > span {
+  gap: 4px !important;
+}
+
+html body .page--m2 .m2-chart-controls > .year-control {
+  flex: 0 0 auto !important;
+}
+
+html body .page--m3 .ranking-panel .top-list {
+  overflow: visible !important;
+}
+
+html body .page--m2 .m2-legend-board {
+  padding: 3px 6px !important;
+  gap: 2px 4px !important;
+}
+
+html body .page--m2 .m2-legend-board > span {
+  gap: 3px !important;
+}
+
+@media (min-width: 1001px) and (max-width: 1366px) {
+  html body .page--m2 .m2-legend-board {
+    flex-wrap: wrap !important;
+  }
+}

@@ -1,0 +1,943 @@
+/* M3-only refresh styles (scoped to .page--m3) */
+/* ====================================================================== */
+/* M3 · 馆藏质量                                                          */
+/* ====================================================================== */
+
+.page--m3 .page-header {
+  min-height: 60px;
+  margin-bottom: 8px;
+  padding-bottom: 7px;
+}
+
+.page--m3 .m3-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 314px;
+  gap: 14px;
+  flex: 1;
+  min-height: 0;
+  align-items: stretch;
+}
+
+.page--m3 .m3-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) 152px;
+  gap: 12px;
+  min-height: 0;
+  min-width: 0;
+}
+
+.page--m3 .m3-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+  min-width: 0;
+  padding-left: 0;
+  border-left: 0;
+}
+
+.page--m3 .composition-panel {
+  flex: 0 0 auto;
+  height: auto;
+  border-bottom: 1px solid rgba(196, 180, 154, 0.72);
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.95), rgba(252, 247, 238, 0.92));
+}
+
+.page--m3 .composition-panel .panel-body {
+  padding: 8px 14px 10px;
+}
+
+.page--m3 .treasure-detail-panel {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding-top: 0;
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.95), rgba(252, 247, 238, 0.92));
+}
+
+.page--m3 .treasure-detail-panel .panel-body {
+  padding: 10px 14px 12px;
+}
+
+.page--m3 .treemap-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  padding: 14px 16px 0;
+  overflow: visible;
+  background:
+    linear-gradient(180deg, rgba(255, 253, 248, 0.96), rgba(251, 246, 236, 0.94));
+}
+
+.page--m3 .treemap-panel .panel-body {
+  padding: 0;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.page--m3 .treemap-head {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.page--m3 .treemap-tools {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px 10px;
+  max-width: 68%;
+}
+
+.treemap-search input {
+  width: 132px;
+  height: 30px;
+  padding: 0 9px;
+  font-size: 9.5px;
+  border-radius: 8px;
+}
+
+.page--m3 .treemap-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0 2px;
+}
+
+.page--m3 .treemap-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  background: transparent;
+}
+
+.page--m3 .treemap-tile {
+  cursor: pointer;
+  outline: none;
+  transition: opacity 220ms ease;
+}
+
+.page--m3 .treemap-tile.is-dimmed {
+  opacity: 0.27;
+}
+
+.page--m3 .treemap-tile .tile-fill {
+  transition: filter 200ms ease, opacity 200ms ease;
+}
+
+.page--m3 .treemap-tile.is-hovered .tile-fill {
+  filter: brightness(1.1);
+}
+
+.page--m3 .treemap-tile.is-active .tile-fill {
+  filter: drop-shadow(0 0 9px rgba(215, 164, 68, 0.72)) brightness(1.06);
+}
+
+.page--m3 .treemap-tile:focus-visible .tile-fill {
+  filter: brightness(1.12);
+}
+
+.tile-name {
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.tile-value {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.tile-unit {
+  font-family: var(--font-sans);
+  font-size: 8.5px;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.tile-change,
+.tile-role {
+  fill: #fffbf2;
+  font-size: 9px;
+  opacity: 0.84;
+}
+
+.tile-role {
+  opacity: 0.72;
+  letter-spacing: 0.08em;
+}
+
+.tile-hover-tip {
+  position: absolute;
+  z-index: 28;
+  transform: translate(-50%, -100%);
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 5px 9px;
+  border: 1px solid rgba(191, 176, 150, 0.9);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.98);
+  box-shadow: 0 6px 18px rgba(70, 50, 25, 0.2);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.tile-hover-tip strong {
+  color: var(--provincial-deep);
+  font-family: var(--font-serif);
+  font-size: 10.5px;
+}
+
+.tile-hover-tip span {
+  color: var(--special-deep);
+  font-size: 9.5px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.tile-popover-connector {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.tile-popover-connector polyline {
+  fill: none;
+  stroke: #cf9e45;
+  stroke-width: 1.3;
+  stroke-dasharray: 3 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tile-popover {
+  position: absolute;
+  z-index: 30;
+  padding: 13px 14px 11px;
+  border: 1px solid rgba(191, 176, 150, 0.95);
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffdf8, #fbf5e9);
+  box-shadow: 0 16px 40px rgba(62, 44, 22, 0.24);
+  color: var(--ink);
+}
+
+.tile-popover-close {
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(47, 107, 94, 0.08);
+  color: var(--ink-3);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.tile-popover-close:hover {
+  background: rgba(194, 112, 74, 0.16);
+  color: var(--special-deep);
+}
+
+.tile-popover-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding-right: 20px;
+}
+
+.tile-popover-province {
+  margin: 0 0 2px;
+  color: var(--ink-3);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+}
+
+.tile-popover-head h3 {
+  margin: 0;
+  color: var(--provincial-deep);
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.tile-popover-role {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-size: 8.5px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.tile-popover-role--provincial {
+  background: var(--provincial-soft);
+  color: var(--provincial-deep);
+}
+
+.tile-popover-role--special {
+  background: var(--special-soft);
+  color: var(--special-deep);
+}
+
+.tile-popover-chart {
+  margin-top: 6px;
+}
+
+.tile-popover-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.popover-grid {
+  stroke: var(--line-soft);
+  stroke-width: 0.8;
+}
+
+.popover-axis,
+.popover-year,
+.popover-unit {
+  fill: var(--ink-3);
+  font-size: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.popover-year.is-current {
+  fill: var(--gold-deep);
+  font-weight: 700;
+}
+
+.popover-current-line {
+  stroke: #cf9e45;
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.popover-unit {
+  fill: var(--ink-4);
+}
+
+.tile-popover-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+  margin: 4px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.tile-popover-stats div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tile-popover-stats dt {
+  color: var(--ink-4);
+  font-size: 8px;
+  white-space: nowrap;
+}
+
+.tile-popover-stats dd {
+  margin: 0;
+  color: var(--ink-strong);
+  font-size: 10px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tile-popover-stats div:nth-child(3) dd {
+  color: var(--provincial-deep);
+}
+
+.tile-popover-stats div:nth-child(4) dd {
+  color: var(--special-deep);
+}
+
+.tile-popover-note {
+  margin: 7px 0 0;
+  color: var(--ink-4);
+  font-size: 8px;
+  line-height: 1.45;
+}
+
+.tile-popover-link {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border: 1px solid rgba(194, 112, 74, 0.45);
+  border-radius: 8px;
+  background: linear-gradient(135deg, #c2704a, #b96842);
+  color: #fffaf0;
+  font-size: 9.5px;
+  font-weight: 650;
+}
+
+.tile-popover-link:hover {
+  background: linear-gradient(135deg, #b56440, #a95936);
+}
+
+/* M3 bottom charts */
+.page--m3 .m3-bottom-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 12px;
+  min-height: 0;
+}
+
+.page--m3 .m3-bottom-row .panel {
+  height: 100%;
+}
+
+.page--m3 .m3-bottom-row .panel-head {
+  padding: 8px 12px 5px;
+}
+
+.page--m3 .m3-bottom-row .panel-title {
+  font-size: 13px;
+}
+
+.page--m3 .m3-bottom-row .panel-body {
+  padding: 4px 12px 8px;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.province-bars {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 6px;
+  align-items: end;
+  height: 88px;
+}
+
+.province-bar-item {
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+  padding: 0 1px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-3);
+}
+
+.province-bar-value {
+  max-width: 100%;
+  overflow: hidden;
+  color: var(--ink-3);
+  font-size: 7.5px;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.province-bar-track {
+  position: relative;
+  width: 100%;
+  max-width: 22px;
+  flex: 1;
+  min-height: 24px;
+  display: flex;
+  align-items: flex-end;
+  border-bottom: 1px solid var(--line);
+}
+
+.province-bar-track i {
+  display: block;
+  width: 100%;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(180deg, #4f8577, #2f6b5e);
+  transition: height 200ms ease;
+}
+
+.province-bar-name {
+  color: var(--ink-2);
+  font-family: var(--font-serif);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.province-bar-item:hover .province-bar-track i,
+.province-bar-item.is-active .province-bar-track i {
+  background: linear-gradient(180deg, #d99b4e, #c2704a);
+}
+
+.province-bar-item.is-active .province-bar-name,
+.province-bar-item.is-active .province-bar-value {
+  color: var(--gold-deep);
+}
+
+.m3-no-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 10px;
+  text-align: center;
+  color: var(--ink-3);
+}
+
+.m3-no-data strong {
+  color: var(--ink-2);
+  font-family: var(--font-serif);
+  font-size: 12px;
+}
+
+.m3-no-data p {
+  margin: 0;
+  max-width: 280px;
+  color: var(--ink-4);
+  font-size: 8.5px;
+  line-height: 1.5;
+}
+
+/* M3 right detail styling */
+.page--m3 .donut-value {
+  fill: var(--ink-strong);
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.page--m3 .donut-block {
+  border-bottom-color: var(--line-soft);
+}
+
+.page--m3 .top-row:hover,
+.page--m3 .top-row.is-active {
+  background: rgba(47, 107, 94, 0.08);
+}
+
+.page--m3 .treasure-detail-name {
+  color: var(--ink-2);
+  font-family: var(--font-serif);
+  font-size: 11px;
+}
+
+.page--m3 .treasure-big strong {
+  color: var(--provincial-deep);
+  font-family: var(--font-serif);
+}
+
+.page--m3 .treasure-stats b {
+  color: var(--special-deep);
+}
+
+.page--m3 .primary-link {
+  border-radius: 9px;
+  background: linear-gradient(135deg, #c2704a, #b96842);
+  color: #fffaf0;
+  border: 0;
+}
+
+.page--m3 .treasure-hint h3 {
+  color: var(--provincial-deep);
+  font-family: var(--font-serif);
+}
+
+@media (max-width: 1220px) {
+  .page--m3 .m3-layout {
+    grid-template-columns: minmax(0, 1fr) 286px;
+    gap: 11px;
+  }
+
+  .page--m3 .treemap-tools {
+    max-width: 74%;
+  }
+
+  .treemap-search input {
+    width: 112px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .page--m3 .m3-layout {
+    grid-template-columns: 1fr;
+    height: auto;
+    gap: 12px;
+  }
+
+  .page--m3 .m3-main {
+    grid-template-rows: auto auto;
+  }
+
+  .page--m3 .treemap-panel {
+    min-height: 560px;
+  }
+
+  .page--m3 .m3-aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  .page--m3 .treemap-panel {
+    min-height: 500px;
+    padding: 12px 12px 0;
+  }
+
+  .page--m3 .treemap-head {
+    flex-direction: column;
+  }
+
+  .page--m3 .treemap-tools {
+    max-width: 100%;
+    justify-content: flex-start;
+  }
+
+  .page--m3 .m3-bottom-row {
+    grid-template-columns: 1fr;
+  }
+
+  .page--m3 .m3-aside {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tile-popover {
+    position: fixed !important;
+    left: 10px !important;
+    right: 10px;
+    top: auto !important;
+    bottom: 10px;
+    width: auto !important;
+    max-height: 76vh;
+    overflow: auto;
+    z-index: 1300;
+  }
+
+  .tile-popover-connector {
+    display: none;
+  }
+}
+
+
+/* ====================================================================== */
+/* M3 · 最新调整：删除类型模块，九省柱图满宽                                 */
+/* ====================================================================== */
+
+.page--m3 .m3-bottom-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  min-height: 0;
+}
+
+.page--m3 .m3-province-panel {
+  height: 100%;
+  padding: 6px 18px 8px;
+}
+
+.page--m3 .m3-province-panel .panel-head {
+  padding: 4px 0 5px;
+}
+
+.page--m3 .m3-province-panel .panel-body {
+  padding: 6px 0 0;
+}
+
+.page--m3 .province-bars {
+  height: 104px;
+  gap: 14px;
+  padding: 0 8px;
+}
+
+.province-bar-value {
+  font-size: 9px;
+}
+
+.province-bar-track {
+  max-width: 40px;
+  min-height: 40px;
+}
+
+.province-bar-name {
+  font-size: 11px;
+}
+
+.province-bar-track i {
+  border-radius: 4px 4px 0 0;
+}
+
+/* M3 · 参考图17版式细化：居中大方块、轨迹卡头部、悬停提示 */
+.page--m3 .treemap-tile .tile-fill {
+  transition: filter 200ms ease, opacity 200ms ease;
+}
+
+.page--m3 .treemap-tile.is-active .tile-fill {
+  filter: drop-shadow(0 0 12px rgba(222, 170, 73, 0.78)) brightness(1.04);
+}
+
+.page--m3 .treemap-tile.is-hovered .tile-fill {
+  filter: brightness(1.08);
+}
+
+.page--m3 .tile-name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.page--m3 .tile-value {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.page--m3 .tile-unit {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  opacity: 0.86;
+}
+
+.page--m3 .tile-change {
+  font-family: var(--font-sans);
+  opacity: 0.86;
+}
+
+.tile-popover-head {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+  padding-right: 22px;
+}
+
+.tile-popover-icon {
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: linear-gradient(160deg, #f6ead4, #fffdf8);
+  color: var(--provincial-deep);
+  box-shadow: 0 3px 9px rgba(70, 50, 25, 0.1);
+}
+
+.tile-popover-title {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.tile-popover-title h3 {
+  margin: 0;
+  color: var(--provincial-deep);
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.tile-popover-province {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 8.5px;
+  letter-spacing: 0.04em;
+}
+
+.tile-popover-role {
+  margin-top: 1px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 8px;
+  font-weight: 650;
+}
+
+.tile-popover-chart-title {
+  margin: 4px 0 3px;
+  color: var(--ink-2);
+  font-family: var(--font-serif);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.tile-popover-compare {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 3px 0 1px;
+}
+
+.tile-popover-compare > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.tile-popover-compare span {
+  color: var(--ink-4);
+  font-size: 8px;
+}
+
+.tile-popover-compare b {
+  color: var(--provincial-deep);
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.tile-popover-compare > i {
+  color: var(--gold-deep);
+  font-style: normal;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.tile-hover-tip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  border: 1px solid rgba(191, 176, 150, 0.95);
+  border-radius: 10px;
+  background: rgba(255, 253, 248, 0.98);
+  box-shadow: 0 8px 20px rgba(65, 46, 22, 0.2);
+  transform: translate(-50%, -100%);
+}
+
+.tile-hover-tip::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 10px;
+  height: 10px;
+  transform: translateX(-50%) rotate(45deg);
+  border-right: 1px solid rgba(191, 176, 150, 0.95);
+  border-bottom: 1px solid rgba(191, 176, 150, 0.95);
+  background: #fffdf8;
+}
+
+.tile-hover-pin {
+  flex: 0 0 auto;
+  width: 17px;
+  height: 17px;
+  display: grid;
+  place-items: center;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--provincial);
+  box-shadow: 0 2px 5px rgba(47, 107, 94, 0.25);
+}
+
+.tile-hover-pin::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #fffaf0;
+}
+
+.tile-hover-tip > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  line-height: 1.25;
+}
+
+.tile-hover-tip strong {
+  color: var(--ink-strong);
+  font-family: var(--font-serif);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.tile-hover-tip span {
+  color: var(--ink-2);
+  font-size: 9px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 700px) {
+  .tile-popover {
+    max-height: 82vh;
+  }
+
+  .tile-popover-compare b {
+    font-size: 13px;
+  }
+}
+
+/* M3 local teal / terracotta palette overrides */
+.page--m3 .role-swatch--provincial,
+.page--m3 .top-bar--provincial { background: #2F6F66 !important; }
+.page--m3 .role-swatch--special,
+.page--m3 .top-bar--special { background: #C8734A !important; }
+.page--m3 .tile-popover-role--provincial { background: #e1ece8; color: #1f4f45; }
+.page--m3 .tile-popover-role--special { background: #f6e5da; color: #914c30; }
+.page--m3 .treasure-big strong { color: #1f4f45; }
+.page--m3 .treasure-stats b { color: #914c30; }
+.page--m3 .primary-link { background: linear-gradient(135deg, #c2704a, #b96842); color: #fffaf0; border: 0; }
+.page--m3 .treasure-hint h3 { color: #1f4f45; }
+.page--m3 .composition-panel .donut-value { fill: #1f3f38; }
+
+/* M3 mobile: keep treemap labels legible with a horizontally scrollable canvas */
+@media (max-width: 700px) {
+  .page--m3 .treemap-wrap {
+    align-items: flex-start;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 6px;
+    scrollbar-width: thin;
+  }
+
+  .page--m3 .treemap-svg {
+    width: 720px;
+    min-width: 720px;
+    height: auto;
+    max-height: none;
+  }
+}

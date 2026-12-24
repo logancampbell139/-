@@ -1,0 +1,23 @@
+{
+  "note": "用户补充的两张藏品图。仅覆盖对应博物馆 + 藏品名称的卡片图片；不改变藏品数据。",
+  "images": [
+    {
+      "museumId": "B09",
+      "museumName": "内蒙古博物院",
+      "artifactName": "北魏牛头鹿角形金步摇",
+      "imagePath": "/assets/collections/provided/B09-step-shake.png",
+      "sourceImage": "docs/provided-images/step-shake-source.png",
+      "sourceRecord": "特色藏品 E42；文物类别 E44；文化类型 E45",
+      "crop": "x=45..315, y=68..278；补白至 3:2"
+    },
+    {
+      "museumId": "B08",
+      "museumName": "西夏陵博物馆",
+      "artifactName": "迦陵频伽",
+      "imagePath": "/assets/collections/provided/B08-kaling.png",
+      "sourceImage": "docs/provided-images/kaling-source.png",
+      "sourceRecord": "特色藏品 D37；文物类别 D39；文化类型 D40",
+      "crop": "x=70..272, y=64..279；补深色底至 3:2"
+    }
+  ]
+}
